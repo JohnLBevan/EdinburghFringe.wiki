@@ -36,6 +36,8 @@ Who's attending or previously attended / for organising with friends & getting t
 - List of each of the data model items / with filters
 - Inclulde API for uploading new data
 - Use OAuth to allow our app & others to interact with the api; probably not important for reading (though may be useful to know who's using so we can contact to inform of changes / limit access if consuming too much bandwidth / etc); however definitely required if uploading data as we'll want to avoid rubbish
+- http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api
+- http://www.odata.org/blog/how-to-use-web-api-odata-to-build-an-odata-v4-service-without-entity-framework/
 
 #App
 - Download performance/event info to make available offline / have settings to allow auto sync (e.g. wifi only / whenever / etc).
