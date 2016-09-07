@@ -50,3 +50,8 @@ Who's attending or previously attended / for organising with friends & getting t
 - Some data could be copied out of the guide (given permission)
 - Some could be input by performers (should be more effective than flyering, so if they're aware of the app may be simplest).  Input would likely be through the site rather than the regular app (or maybe create a separate app as performers may only have access to phones rather than computers?).
 - Need way to verify those uploading data (or moderate after) to ensure genuine info / no one tries to spoof competition / no "trolling" fake events.
+
+
+#nice to haves
+- though payments for fringe may be hard to sort out, charity fundraisers could be done using something like the virgin money api (they were also the 2016 sponsors, which is a nice coincidence): https://developer.virginmoneygiving.com/
+
